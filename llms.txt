@@ -1,0 +1,62 @@
+# Sahil Bhosale
+
+> Mobile Engineer based in Pune, India. 2 years of production experience building AI-powered apps for Android and iOS. Open to roles anywhere in India and remote.
+
+## Who is Sahil Bhosale?
+
+Sahil Bhosale is a Mobile Engineer from Pune, India. He has 2 years of professional experience shipping production mobile applications across healthcare (DocGrow), lifestyle (Ribin), and fintech (Byndele). His primary stack is React Native, TypeScript, Expo, Supabase, and Redux. He integrates AI APIs including Gemini Flash directly into mobile apps.
+
+He holds a Bachelor of Engineering in Computer Science (CGPA 7.99) from Savitribai Phule Pune University, graduating in 2023.
+
+He is currently building PARATA (an AI-powered goalkeeper cognitive training app) and SquadSeek (a football match coordination app). He is open to Mobile Engineer roles anywhere in India and remote globally.
+
+## Skills
+
+- React Native (2 years production)
+- TypeScript, JavaScript
+- Expo, React Navigation
+- Redux, Zustand
+- Supabase, PostgreSQL
+- Node.js, REST APIs
+- Gemini Flash API, AI integration
+- Git, GitHub, Figma
+- AWS Amplify, Auth0, Firebase
+- Kotlin (learning)
+- Reanimated 3, System Design (exploring)
+
+## Notable Achievements
+
+- Reduced booking flow from 5 steps to 3 at Ribin, driving a 40% increase in task completion rate
+- Increased average session time by 20% by building a reels-style video feature at Ribin
+- Reduced onboarding from 5 steps to 2 at DocGrow
+- Built a custom photo editor from scratch in React Native at DocGrow
+- Built 15 screens for a fintech app used by 100+ early testers at Byndele
+
+## Projects
+
+- PARATA: AI-powered goalkeeper cognitive training app (React Native, Expo, Supabase, Gemini Flash API). Status: Building.
+- SquadSeek: Football match coordination app (React Native, Supabase, Google Maps API). Status: Building.
+- Kickoff Diary: Football memory and scrapbook app concept (React Native, Expo, Supabase).
+
+## Work History
+
+- DocGrow (Sep 2025 to present): Mobile Engineer — AI-powered CRM and marketing platform for doctors
+- Ribin (Aug 2024 to Jun 2025): Mobile Engineer — lifestyle and gifting app
+- Byndele (Dec 2023 to Jun 2024): Mobile Engineer Intern — fintech app
+
+## Education
+
+- Bachelor of Engineering, Computer Science — Savitribai Phule Pune University (2019 to 2023), CGPA 7.99
+
+## Availability
+
+Open to work. Looking for Mobile Engineer roles anywhere in India and remote. Immediate availability.
+
+## Contact
+
+- Website: https://sahilbhosale.dev
+- Email: sahilbhosale0808@gmail.com
+- LinkedIn: https://linkedin.com/in/sahil-bhosale
+- GitHub: https://github.com/SahilBhosale0808
+- Twitter: https://twitter.com/imSahil2727
+- Blog: https://sahilbhosale.hashnode.dev
